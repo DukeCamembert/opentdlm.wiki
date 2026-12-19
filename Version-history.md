@@ -1,5 +1,12 @@
 # Version history
 
+## v0.1.2 (2026-12-19)
+
+Hotfix.
+
+- **Videos.** The game no longer opens a command prompt window every time it plays a video, and
+  the videos no longer stall the game while they open.
+
 ## v0.1.1 (2026-12-19)
 
 ### Fixes
