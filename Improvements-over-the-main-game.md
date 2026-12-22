@@ -15,6 +15,12 @@ game's six languages (English, French, German, Spanish, Italian and Portuguese).
 | CD Drive | *Sound Options*, with *Audio CD* | Automatic, or a drive with audio tracks | Picks the drive the music CD is read from. |
 | Pause Music | *Sound Options* | **On**, Off | The original keeps the music playing in the pause menu. |
 | Channels | *Sound Options* | The original's choices, plus Unlimited | With Unlimited, no engine or effect is cut off on a full grid. |
+| Car Detail | *Video Detail Options* | Low, Medium, High, **Max** | Max draws every car with its finest model, shadow and glow at any distance. Low, Medium and High are the original's. |
+| HD Sky | *Video Detail Options* | **Off**, On | Uses `sky4.dat` from the installation: the same sky at twice the resolution. The original ships it but never uses it. |
+| V-Sync | *Video Detail Options* | **Off**, On | Each frame waits for the monitor, so the image does not tear. |
+| Frame Limit | *Video Detail Options* | **Off**, 30, 60, 75, 120, 144, 165, 240 | A ceiling on frames per second, in the menus and in races. |
+| Interpolation | *Video Detail Options* | Off, **On** | Draws the cars and the camera between the last two race steps, so movement is smooth above 30 frames per second. The original draws one frame per race step. |
+| Max Draw Distance | *Video Detail Options* | Off, **On** | Draws the objects of the whole map and the cars at any distance. The original draws only 17 cells of the track grid ahead of the camera. The weather fog does not change (it stays at 17 cells). |
 
 Bold marks the default.
 

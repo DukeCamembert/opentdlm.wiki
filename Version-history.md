@@ -1,5 +1,51 @@
 # Version history
 
+## v0.1.4 (2026-12-22)
+
+### Improvements over the original
+
+- **Interpolation.** New line in Video Detail Options, on by default. The race still runs at 30
+  steps per second, but each frame draws the cars and the camera between the last two steps, so
+  movement is smooth above 30 frames per second. The picture is at most one step (1/30 s) behind
+  the race; the physics, the AI and the sound do not change. Camera cuts and cars that jump (the
+  repositioner, the pits) are not interpolated. Particles, sparks, tyre marks, rain and the
+  headlights on the track are still drawn at 30 per second. Set it to Off to get the original's
+  one frame per step.
+- **Max Draw Distance.** New line in Video Detail Options, on by default. The race draws the
+  objects of the whole map and the cars at any distance, instead of the original's 17 cells of the
+  track grid ahead of the camera. The weather fog does not change (it stays at
+  17 cells). Set it to Off for the original's range.
+
+### Performance
+
+- **Track colours.** The track meshes are no longer rewritten after loading. The colour of each
+  track vertex (the time of day and the headlights) lives in a single table that a vertex shader
+  reads, with the same formulas as before. Frames where the light changes went from 34–40 ms to
+  21–23 ms in the 24 Hours at night with Max Draw Distance, and the image is pixel-identical.
+
+### Fixes
+
+- **Pit menu.** With the pit menu open, the race HUD (speedometer, panels, boxes, clock) is no
+  longer drawn under it, as in the original. The notices and the SAVE GAME warning stay.
+- **Radio warnings.** The worn tyres / hot engine and blown engine warnings now reach the
+  commentator. As in the original, each warning is said once until the car recovers, and none is
+  said during a replay. The Arcade time-out line is also silent in replays.
+- **AI driving the player's car.** When the AI drives the player's car into the pits, it now takes
+  the same pit-stop decision as the opponents.
+- **Sound.** On a camera cut the track sounds no longer get a Doppler jump.
+- **Test Car telemetry.** As in the original, the telemetry is not cleared between test races:
+  each race records over what the previous one left.
+
+### Viewer
+
+- **Car LOD.** A new box in the Car section picks one of the car's 4 models, from 0 (the finest)
+  to 3 (the coarsest). `LM24_CAR_LOD`, if set, wins over it.
+- **Drawing.** A new section with two switches: triangle edges (wireframe) over the whole scene,
+  and bilinear texture filtering (on by default; off shows each texture pixel as a square).
+- **TGA and F24 files from any folder.** A new source in the Images tab lists every `.tga` and
+  `.f24` of a folder you type, with its subfolders (for example the `Data` folder of another
+  version of the game), and shows them.
+
 ## v0.1.3 (2026-12-21)
 
 ### Improvements over the original
