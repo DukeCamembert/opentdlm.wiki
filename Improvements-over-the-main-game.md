@@ -30,7 +30,7 @@ Bold marks the default.
   its proportions at any aspect ratio. The pit-stop view fills the screen.
 - **Any frame rate.** List scrolling, sliding boxes and menu timers keep the original's pace at any
   frame rate. The original's arithmetic breaks above 1000 fps and needs a frame-rate cap; Open TDLM
-  does not.
+  does not. The Challenge ribbon moves once per race step instead of once per drawn frame.
 
 ## Controllers
 
@@ -50,9 +50,15 @@ Bold marks the default.
 ## Files and installation
 
 - **Saves** are kept in `%LOCALAPPDATA%` instead of the game folder.
+- **Autosave.** The career is saved into the save in use after every race (every mode but the demo)
+  and on exit, and the game loads that save at startup. In the 24 Hours the race is saved at every
+  pit stop; Amateur and Professional resume it, and a finished 24 Hours deletes it.
+- **Car setup in `lemans.ini`.** The file always keeps the player's own setup. The original also
+  wrote it while a race was open, so quitting in the middle of a cup left the cup's imposed setup
+  as the player's setup at the next start.
 - **Installer.** Installs for the current Windows user without administrator rights. It finds an
   installed copy of the original, or copies the game from the disc or an `.iso` without mounting
-  it. It checks for newer releases when it opens.
+  it. The setup and the launcher check for newer releases when they open.
 - **Videos.** The game's Indeo Video 5 videos, which Windows no longer decodes, play through a
   small LGPL build of FFmpeg shipped with each release.
 
